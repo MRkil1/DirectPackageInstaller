@@ -76,6 +76,13 @@ namespace DirectPackageInstaller.ViewModels
             set => this.RaiseAndSetIfChanged(ref _SegmentedMode, value);
         }
         
+        private bool _DirectDownloadMode = false;
+        public bool DirectDownloadMode 
+        {
+            get => _DirectDownloadMode;
+            set => this.RaiseAndSetIfChanged(ref _DirectDownloadMode, value);
+        }
+        
         private bool _useAllDebrid = false;
         public bool UseAllDebrid 
         {
