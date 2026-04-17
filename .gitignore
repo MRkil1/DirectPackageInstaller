@@ -1,60 +1,20 @@
 ```
 # Build artifacts
-*.obj
+bin/
+obj/
 *.exe
 *.dll
 *.pdb
-*.user
-*.aps
-*.ncb
-*.suo
-*.tlb
-*.tlh
-*.bak
-*.cache
-*.ilk
-*.log
-*.lib
-*.exp
-*.iobj
-*.ipdb
-*.metadata
-*.metalog
-*.tlog
+*.userprefs
 
 # Dependencies
 packages/
-bin/
-obj/
-Debug/
-Release/
-x64/
-x86/
-*.userosscache
-*.sln.docstates
 
-# IDE
-.vs/
-*.userprefs
-*.suo
+# Logs
+*.log
+
+# User-specific files
 *.user
-*.aps
-*.to
-*.pidb
-*.svclog
-[Thumbs.db]
-ehthumbs.db
-*.stackdump
-*.VC.db
-*.VC.VC.opendb
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Icon?
-Thumbs.db
+*.suo
+.vs/
 ```
